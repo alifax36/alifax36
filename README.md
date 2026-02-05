@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Cytometry In R
+
+- Location: Poitiers, France
+
+- My Favorite Fluorophore/Metal-Isotope: Spark Blue 550
+
+- Previous Coding Experience: basic R commands
+
+- What I Hope to Get From This Course: a free and customizable solution to analyze my Flow Cytometry data, especially learn tools for fast cell annotation
